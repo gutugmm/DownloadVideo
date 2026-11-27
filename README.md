@@ -1,4 +1,4 @@
-# 🚀 DownloadVideo
+# 🚀 DownloadVideo - Windows
 
 ### Gerenciador de downloads de vídeos, áudios e playlists de diferentes plataformas.
 
