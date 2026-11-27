@@ -89,7 +89,7 @@ Gutemberg Mendes Martins
 Desenvolvido com criatividade, aprendizado, tecnologia e o apoio da Inteligência Artificial.
 
 **DownloadVideo — Mais praticidade para gerenciar seus downloads.**
-<img width="1898" height="946" alt="Captura de tela 2026-11-26 223912" src="https://github.com/user-attachments/assets/86f737fe-3f6e-43ce-a927-b51d38e2bfb2" />
+<img width="1898" height="946" alt="image" src="https://github.com/user-attachments/assets/5832ce9c-456c-40b1-a64f-16a4a6666511" />
 <img width="1898" height="946" alt="Captura de tela 2026-11-26 223528" src="https://github.com/user-attachments/assets/957ae658-87b0-4289-a0f9-33ec11170160" />
 <img width="1894" height="946" alt="Captura de tela 2026-11-26 223601" src="https://github.com/user-attachments/assets/9d7fe816-0ec6-4670-b1ab-d31904743283" />
 <img width="1900" height="947" alt="Captura de tela 2026-11-26 223626" src="https://github.com/user-attachments/assets/48732998-dc3c-4554-8ea7-ff2a9e456357" />
